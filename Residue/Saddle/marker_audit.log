@@ -1,0 +1,14 @@
+FROZEN.sha256 verified
+SHA256SUMS verified
+Original cases passed exact rational saddle-defect, grouping, and input-bound checks. Score orders {1: 5, 2: 4}
+mixed bits 20 score order 1 log balls 19 exact zeros 2 max score error/radius 0.999734
+mixed bits 24 score order 2 log balls 19 exact zeros 2 max score error/radius 0.9995808
+mixed bits 36 score order 2 log balls 19 exact zeros 2 max score error/radius 0.9995808
+flat -1 bits 3 score order 1 log balls 9 exact zeros 1 max score error/radius 0.7254296
+flat -1 bits 8 score order 1 log balls 9 exact zeros 1 max score error/radius 0.7254296
+flat -1 bits 10 score order 2 log balls 9 exact zeros 1 max score error/radius 0.7242099
+flat +1 bits 3 score order 1 log balls 9 exact zeros 1 max score error/radius 0.07288376
+flat +1 bits 8 score order 1 log balls 9 exact zeros 1 max score error/radius 0.07288376
+flat +1 bits 10 score order 2 log balls 9 exact zeros 1 max score error/radius 0.01661564
+linear bits 90 score order 1 log balls 9 exact zeros 1 max score error/radius 0
+Invalid asymmetric input accepted by pack, log 0 expected for symmetric part [0.0231968775 +/- 3.93e-11]

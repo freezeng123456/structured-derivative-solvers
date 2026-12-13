@@ -1,0 +1,13 @@
+# Signed quadratics and rare high-degree couplings
+
+Private development benchmark. This is a targeted transfer test on the domain of the [Hermite recurrence control](Hermite.md). It assesses the characteristic-function algorithm against a specialized direct recurrence and a log-series Taylor method. No claim of representative workloads.
+
+Freeze `phase.py`, `taylor.py`, `hermite.py`, `reference.py`, `race.py`, `score.py`, this protocol and the Hermite proof before requesting the nine held-out inputs. Do not tune the methods to them. Report every failure. Development cases from `toy.py` are excluded.
+
+For each input compute logs of the raw derivative and every ordinary coefficient derivative, with fixed listed coefficients during differentiation. Use b = E+20 relative bits. The answer passes when all natural-log balls overlap the direct reference and both the largest log radius and the largest absolute log midpoint discrepancy plus reference radius are below 2^(−b−2). For this small error, exponentiation gives the requested relative bound. Check every scored first call, plus consistency of warm reruns.
+
+Choose one blind input per pair of dimension 2, 4, 6 and interaction count 1, 2, 3. Cycle E=72, 84, 120 across each row and column. Use the exact constraints in race.py, including absolute degrees between √M/2 and 2√M, at least two involved coordinates per interaction, signed diagonal quadratic coefficients of magnitude in [Nᵢ/128,Nᵢ/32], and nonzero interaction weights of magnitude at most 1/(64M). Include both signs across the corpus. The generator chooses the details independently and records its seed.
+
+For each case use a separate process for each method in each of three cyclically ordered rounds. Time one first and three warm calls per process, charging all data-dependent setup on each invocation. The input arrives as parsed exact integers. Exclude imports, input verification, serialization and scoring from call times. The phase solver has a separately reusable setup. Both controls do all work inside their single call, so zero in their setup column means no work moved out. Report median warm totals across the nine calls, median first times across three calls, and maximum process peak RSS. The process includes Python, imported libraries and validation. The fastest accurate median warm total wins each case. The reference is excluded from timing comparisons.
+
+Use Python 3.12 and python-flint 0.9.0 with assertions enabled. Run `python3 -B race.py > runs.jsonl`, then `python3 -B score.py runs.jsonl > measurements.csv` in a scratch copy. Preserve the original records. These are serial CPU comparisons. Warm, setup and total medians need not add.

@@ -1,0 +1,10 @@
+independent N=(2, 3) theta=0.00000 alpha=0.00000 histories=12 marks=6 largest error/balanced bound=0.000000
+signed N=(3, 4, 5) theta=0.11667 alpha=0.12747 histories=120 marks=12 largest error/balanced bound=0.032894
+exhausted N=(1, 2, 4) theta=0.09000 alpha=0.09444 histories=30 marks=12 largest error/balanced bound=0.001167
+large row N=(3, 5) theta=0.30556 alpha=0.44611 histories=24 marks=6 largest error/balanced bound=0.000153
+positive N=(10,) theta=0.40000 alpha=1.11111 histories=11 marks=2 largest error/balanced bound=0.000000
+scalar negative, s=1/10, m=16, error/sharp bound=0.9333049698
+scalar negative, s=1/10, m=64, error/sharp bound=0.9821800481
+scalar negative, s=1/10, m=256, error/sharp bound=0.9954656113
+scalar negative, s=1/10, m=1024, error/sharp bound=0.9988613024
+All rational checks passed.

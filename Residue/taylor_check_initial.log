@@ -1,0 +1,15 @@
+n 1 singleton base 6.7000e-01 relative errors p 2.2204e-16 gradient 2.2204e-16
+n 1 singleton base 3.0000e-05 relative errors p 6.6613e-16 gradient 4.4409e-16
+n 1 singleton base 1.3000e-02 relative errors p 1.3323e-15 gradient 2.2204e-16
+n 2 singleton base 6.7000e-01 relative errors p 1.1102e-16 gradient 4.4409e-16
+n 2 singleton base 3.0000e-05 relative errors p 2.7756e-15 gradient 2.2204e-16
+n 2 singleton base 1.3000e-02 relative errors p 2.8866e-15 gradient 6.6613e-16
+n 3 singleton base 6.7000e-01 relative errors p 3.7748e-15 gradient 4.4409e-16
+n 3 singleton base 3.0000e-05 relative errors p 3.7748e-15 gradient 1.3323e-15
+n 3 singleton base 1.3000e-02 relative errors p 3.7748e-15 gradient 5.5511e-16
+n 4 singleton base 6.7000e-01 relative errors p 2.2204e-16 gradient 6.6613e-16
+n 4 singleton base 3.0000e-05 relative errors p 3.1974e-14 gradient 1.3489e-13
+n 4 singleton base 1.3000e-02 relative errors p 4.4409e-16 gradient 6.6613e-16
+n 5 singleton base 6.7000e-01 relative errors p 2.8866e-15 gradient 1.3323e-15
+n 5 singleton base 3.0000e-05 relative errors p 5.9952e-15 gradient 5.5267e-13
+n 5 singleton base 1.3000e-02 relative errors p 2.2204e-15 gradient 2.2204e-15

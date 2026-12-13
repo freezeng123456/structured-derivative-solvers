@@ -1,0 +1,17 @@
+n, signed remainder over claimed bound for log, singleton, distinct, repeated
+flat 2 0.08509870 0.05178571 0.05078006 1.00000000
+flat 20 0.42185198 0.32172355 0.31878126 0.35846687
+flat 200 0.85472468 0.79979007 0.79820782 0.80895177
+flat 2000 0.98226574 0.97417139 0.97393936 0.97531506
+flat 20000 0.99818394 0.99733522 0.99731090 0.99745274
+flat 200000 0.99981795 0.99973267 0.99973022 0.99974445
+diagram gradients matched, largest relative K4 excess on bare pair coefficient 0
+rational (1, 4, 3) 9 pair checks, min/max exact H3 over anchored H3 0.208918 0.661877
+diagram gradients matched, largest relative K4 excess on bare pair coefficient 0
+rational (3, 2, 4) 9 pair checks, min/max exact H3 over anchored H3 0.151082 0.582920
+diagram gradients matched, largest relative K4 excess on bare pair coefficient 0
+rational (2, 1, 1) 9 pair checks, min/max exact H3 over anchored H3 0.576187 0.979933
+diagram gradients matched, largest relative K4 excess on bare pair coefficient 0.00297819
+rational (1, 2, 3, 1) 16 pair checks, min/max exact H3 over anchored H3 0.113506 0.667425
+diagram gradients matched, largest relative K4 excess on bare pair coefficient 0
+rational (1, 2, 4) 9 pair checks, min/max exact H3 over anchored H3 1.000000 1.000000

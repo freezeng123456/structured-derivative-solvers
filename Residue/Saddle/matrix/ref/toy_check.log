@@ -1,0 +1,9 @@
+negative diagonal boundary 3 max radius 1.052265431252364e-60
+proportional 6 max radius 9.449751805255546e-61
+no interactions 10 max radius 1.2140437255994486e-60
+mixed signs, zero anchor diagonal 10 max radius 1.1383224855334438e-60
+sparse signed 15 max radius 1.2265713549349148e-60
+grouped nonadjacent coordinates 15 max radius 1.2267609649168302e-60
+dense signed 15 max radius 1.719541189096113e-60
+scalar recurrence, sign 1 residual radius 5.930249335595006e-63
+scalar recurrence, sign -1 residual radius 5.60682123851085e-63

@@ -1,0 +1,12 @@
+PASS nonnegative second correction D=3 with 6 cubic and 0 quartic tensor entries
+PASS exact rational N=(1, 2, 7) max activity degree=4 p=0..3
+209 monomials x 4 value checks, 209 L2 checks
+6 markers x 84 monomials x 4 truncation orders x two list orientations
+Linear chain, weighted matrix derivative and weighted degree improvements hold.
+PASS actual marker lower bounds or exact zero, 19 markers of degree 1..3
+PASS nonnegative second correction D=4 with 9 cubic and 6 quartic tensor entries
+PASS exact rational N=(1, 2, 7) max activity degree=4 p=0..3
+209 monomials x 4 value checks, 209 L2 checks
+6 markers x 84 monomials x 4 truncation orders x two list orientations
+Linear chain, weighted matrix derivative and weighted degree improvements hold.
+PASS actual marker lower bounds or exact zero, 34 markers of degree 1..4

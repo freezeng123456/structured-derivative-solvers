@@ -1,0 +1,2 @@
+PASS 34 multi-indices x 5 orders = 170 Euler, marking and sign checks
+N=(1, 2), hyperedges=((2, 0), (1, 1), (0, 3), (2, 2)), strict rational arithmetic, total edge degree <= 3

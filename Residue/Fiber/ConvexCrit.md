@@ -1,0 +1,23 @@
+# Independent internal audit of [WeightConvex](WeightConvex.md)
+
+13 December 2026. Private mathematical review of the 14,947-byte draft. I found no counterexample to the main promise theorem or the explicit factorial construction. I took fixed-dimensional integer feasibility, fixed-variable real feasibility, LLL, short lattice generating functions and polynomial-time Smith reduction as dependencies. This review concerns the reductions.
+
+## Two necessary qualifications
+
+1. Specify an explicit list of binary rational monomial coefficients and an explicit rational inequality system. If arithmetic circuits were allowed, \(n\) repeated squarings of 2 produce the constant \(p=2^{2^n}\) on \(P=\{0\}\) with \(D=E=0\). At relative error \(1/2\) a normalized binary exponent for \(e^{-p}\) alone needs \(\Theta(2^n)\) bits.
+2. A supplied coarse convex approximation by itself cannot justify the optional extension to extra weights. On \([0,2^n-1]\) put \(W(j)=1+C(\mathrm{bits}_n(j))\) for a Boolean circuit \(C\), interpolating linearly between consecutive integers. Then \(|-\log W-0|<1\) everywhere. With \(b=n+3\), rounding the approximate sum minus \(2^n\) recovers the number of satisfying assignments since the absolute error is at most \(1/4\). Require a polynomial-time construction of polynomially many rational cells partitioning the lattice points, each with an explicit polynomial of polynomial degree and bit size approximating the negative log to \(2^{-b-5}\) on lattice points, **and** the continuous convex promise for that polynomial.
+
+For optional rational affine \(\ell^\nu\), the integer bands miss values such as \(3/2\). Clear a positive common denominator \(q\), band \(q\ell\), and subtract \(\nu\log q\) from the log weight. Include \(\log_2(1+|\nu|)\) in the precision budget.
+
+## Uniformity checks
+
+* Restrict to lattice coordinates first. At most \(d\) independent integral equations require elimination. A full-dimensional vertex simplex supplies a polynomial-bit determinant lower bound after scaling by \((4R)^{-n}\). The contracted vertices have \(p\le c+2E+1/2\). Feasibility uses \(n(n+1)\) real variables. Bisection retains a common feasible tuple. Independently rounding inside the linear intersections changes every relevant determinant by at most \(q/4\) using a box derivative bound. Hence every barycentric magnitude is at most 3, even for nonconvex sublevels.
+* The dual vector bound is \(\|T^\top z\|_2<n^{3/2}2^{(n-1)/2}\). The enclosing interval has length at most \(8n^2 2^{(n-1)/2}\), enlarged by a factor of at most 63 on contraction reversal. After a failure, the first successful scale satisfies \(h\ge4H\), so \(2E+h/8\le h/4\). Only \(O(1+\log R)\) scales are tried. The omitted fraction per node is at most \(Ne^{-3h+1+2E}\), summable by disjointness at each depth.
+* Terminal extrapolation has \(\delta=1/(4(D+1)^2)\), giving \(D\,\mathrm{arcosh}(1+2\delta)\le1\). The grid costs \(O_d((D+1)^{2d})\) cells. The Taylor degree in the lattice variables is at most \(mD\) with common denominator dividing \(m!Q^m\) for a denominator \(Q\) of \(p-c\). Only \(O_d((1+mD)^d)\) coefficients occur. Computing the scale requires \(b+O(1+\log(2+|c|))\) bits of \(\log 2\). Drop small positive contributions before exponent alignment.
+* For the factorial application take \(2^L\) to bound the total number of individual arguments as well. Finite differences of degree \(D\) involve \(O(D)\) evaluations per band and factorial denominators of polynomial bit size. On a long band the Markov bound times the nearest-integer distance costs at most \(1/8\) of the supremum. Singleton cuts and the arrangement retain all lattice points. Smith substitution preserves the lattice bijection and the fixed-dimensional bound.
+
+## Independent check of growing polynomial degree
+
+Given a short representation with summands \(\alpha z^v/\prod_j(1-z^{u_j})\) and at most \(d\) denominators per summand, set \(z_i=e^{a_i t}\). For degree \(K\), extract coefficients through \(t^K\) by removing the simple poles and truncating each remaining series through \(K+d\). Reciprocal series with constant 1 use finite geometric sums. Denominators per series divide \(((K+d+1)!)^{K+d}\) apart from the removed linear factors, so exact arithmetic has polynomial bit cost.
+
+Interpolate \(\sum_x(a\cdot x)^k\) for \(k\le K\) on \(a=Mw+\{0,\ldots,K\}^d\). Choose \(w=(1,s,\ldots,s^{d-1})\) avoiding every \(u_j^\perp\) by trying at most \(1+(d-1)\#\{u_j\}\) positive integers. Take \(M=1+dK\max_j\|u_j\|_\infty\), or 1 if there are no poles. Every grid specialization is valid. Dividing by multinomial coefficients recovers all mixed moments with polynomial bit lengths, independently confirming the unary-degree dependence.

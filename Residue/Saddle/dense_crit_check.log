@@ -1,0 +1,1 @@
+PASS: N=(1,2,1), D=4, six edges, activity degrees 1..3. Exact matching DP at k=1..11 confirms the complete u-polynomials, all deletion remainders and the p=2 total-degree cutoff.

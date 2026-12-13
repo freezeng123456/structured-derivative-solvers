@@ -1,0 +1,18 @@
+E 72 large q False
+phase max radius / allowance 7.600549430719639e-06
+taylor max radius / allowance 6.562525866995715e-17
+hermite max radius / allowance 0.031250001047737896
+reference max radius / allowance 1.3877787988760216e-17
+all markers overlap independent enclosure contained
+E 120 large q False
+phase max radius / allowance 2.7910432626805855e-20
+taylor max radius / allowance 1.0305057357837943e-16
+hermite max radius / allowance 3.884453987634817e-09
+reference max radius / allowance 1.0482828957248874e-28
+all markers overlap independent enclosure contained
+E 72 large q True
+phase max radius / allowance 3.3504118334803934e-05
+taylor max radius / allowance 2.4036992755327447e-05
+hermite max radius / allowance 0.031250000931322575
+reference max radius / allowance 1.0189915588838111e-11
+all markers overlap 

@@ -1,0 +1,13 @@
+integer recurrence, groups 3 m 16 max errors 0.0156009 0.000425649 1.67686e-05
+integer recurrence, groups 3 m 32 max errors 0.00785152 0.000107105 2.11956e-06
+integer recurrence, groups 3 m 64 max errors 0.00393907 2.68708e-05 2.66533e-07
+integer recurrence, groups 2 m 16 max errors 0.00778708 0.000105975 2.13502e-06
+integer recurrence, groups 2 m 32 max errors 0.0038744 2.60862e-05 2.60146e-07
+integer recurrence, groups 2 m 64 max errors 0.00193246 6.47165e-06 3.21089e-08
+weak full-rank direct expansion 10 outputs, p 1 max radius 5.516716213279984e-53
+mixed full-rank contour 10 outputs, p 2 max radius 1.1485742352009002e-50
+large signed contour -1 p 3 outputs 10 max radius 1.3764155152582097e-56 max midpoint difference 4.1852602871410437e-57
+large signed contour 1 p 2 outputs 10 max radius 1.5220735059901404e-44 max midpoint difference 3.7330167483746075e-45
+exact row norm 0 x 1/8, max radius 8.04770124713792e-57
+exact row norm -1 x 1/8, max radius 2.2702951062205825e-56
+exact row norm 1 x 1/8, max radius 2.2672085453372336e-56
