@@ -1,0 +1,20 @@
+{
+  "red_team_v5": {
+    "zero_point_partitioned_cavity": {
+      "n_routed_to_cavity": 1,
+      "D2_at_exact_zero": 0.0,
+      "joint_norm_bound": 255154323.62691686
+    }
+  },
+  "benchmarks": {
+    "linear_thimble_goe_4d": {
+      "estimate": 0.018519156591335895,
+      "se": 0.0015437735606852263,
+      "avg_sign": 0.1373094784441968,
+      "circuit_breaker_tripped": false,
+      "status": "CERTIFIED_THIMBLE_RQMC",
+      "elapsed_s": 0.041558625000000404
+    }
+  },
+  "elapsed_s": 0.043
+}

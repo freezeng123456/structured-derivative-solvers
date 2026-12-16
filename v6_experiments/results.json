@@ -1,0 +1,844 @@
+{
+  "version": "v6.1",
+  "total_runtime_sec": 0.9252397920000002,
+  "all_passed": true,
+  "test_1_jacobian_exactness": {
+    "passed": true,
+    "n_points": 100,
+    "d": 8,
+    "r": 4,
+    "kappa": 28.09254315727768,
+    "takagi_rel_err": 2.447160980363918e-15,
+    "max_rel_err": 3.129037419425441e-10,
+    "mean_rel_err": 9.148418960136342e-11
+  },
+  "test_2_ill_conditioned_cubic_goe": {
+    "passed": true,
+    "d8_goe": {
+      "kappa": 28.301952298271967,
+      "tangent_avg_sign": 0.3442230594116552,
+      "avg_sign": 0.8031186084141718,
+      "breaker_rate": 0.0,
+      "takagi_rel_err": 1.998935399959784e-15,
+      "ssh_rank": 4
+    },
+    "d12_goe": {
+      "kappa": 27.63128196767857,
+      "tangent_avg_sign": 0.28926889745751583,
+      "avg_sign": 0.6012490653975522,
+      "breaker_rate": 0.00016666666666666666,
+      "takagi_rel_err": 2.1964485447999325e-15,
+      "ssh_rank": 5
+    },
+    "verifiable_benchmark": {
+      "kappa": 27.599999999999884,
+      "exact_real": 1.081416895310407,
+      "exact_imag": -0.34295764949351437,
+      "homology_runs": [
+        {
+          "r_damp": 3.5,
+          "est_real": 1.0789490169740894,
+          "est_imag": -0.34199545327122255,
+          "rel_err": 0.002334797341371,
+          "avg_sign": 0.911487437150758,
+          "std_err_rel": 0.004497526565755741
+        },
+        {
+          "r_damp": 5.0,
+          "est_real": 1.0839381053284158,
+          "est_imag": -0.34033548609994946,
+          "rel_err": 0.0032063690935007954,
+          "avg_sign": 0.9230635003621206,
+          "std_err_rel": 0.004338411255815237
+        },
+        {
+          "r_damp": 8.0,
+          "est_real": 1.0810678275751924,
+          "est_imag": -0.34558751020343637,
+          "rel_err": 0.002338416836785676,
+          "avg_sign": 0.9273387041695936,
+          "std_err_rel": 0.004302360407798978
+        }
+      ],
+      "max_homology_diff": 0.005275616954628262
+    },
+    "timing_scaling": {
+      "n_steps": 1500,
+      "t_d8_sec": 0.05847641700000006,
+      "t_d16_sec": 0.06539908400000005,
+      "us_per_step_d8": 38.98427800000004,
+      "us_per_step_d16": 43.59938933333337,
+      "ratio_16_over_8": 1.1183839119281194
+    }
+  },
+  "test_3_anisotropic_near_pole_cavity": {
+    "passed": true,
+    "axis_aligned_near_pole": {
+      "stripped_pole_dist": 0.01,
+      "target_function": "h(z) = F(z) / S_sing(z) [singular-stripped holomorphic factor]",
+      "optimal_radii": [
+        0.6428125000000001,
+        1.0625,
+        1.1475
+      ],
+      "M_R_h_raw": 7.256994203456086,
+      "M_R_h_certified": 8.708393044147304,
+      "scalar_cauchy_remainder_bound_h": 0.009732416887225105,
+      "joint_norm_bound": 81.58998267046755,
+      "adversarial_audit": {
+        "n_trials": 50,
+        "torus_violations": 0,
+        "remainder_violations": 0,
+        "total_violations": 0,
+        "max_observed_h": 7.256994203456086,
+        "certified_M_R_h": 8.708393044147304,
+        "headroom_ratio": 1.2,
+        "max_observed_remainder": 0.00012595638816608276,
+        "certified_scalar_remainder_bound_h": 0.009732416887225105
+      }
+    },
+    "oblique_near_pole": {
+      "stripped_pole_dist": 0.01,
+      "target_function": "h(z) = F(z) / S_sing(z) [singular-stripped holomorphic factor]",
+      "optimal_radii": [
+        0.8904761904761904,
+        1.142777777777778,
+        1.1333333333333333
+      ],
+      "M_R_h_raw": 3.601037094041737,
+      "M_R_h_certified": 4.321244512850084,
+      "scalar_cauchy_remainder_bound_h": 0.0015282701446271804,
+      "joint_norm_bound": 24.731253933648105,
+      "adversarial_audit": {
+        "n_trials": 50,
+        "torus_violations": 0,
+        "remainder_violations": 0,
+        "total_violations": 0,
+        "max_observed_h": 3.601037094041737,
+        "certified_M_R_h": 4.321244512850084,
+        "headroom_ratio": 1.2,
+        "max_observed_remainder": 2.769251268975552e-05,
+        "certified_scalar_remainder_bound_h": 0.0015282701446271804
+      }
+    }
+  },
+  "test_4_folding_and_stokes_breakers": {
+    "passed": true,
+    "competing_saddle": {
+      "grid_points": 1581,
+      "n_triggered": 189,
+      "n_folded": 144,
+      "n_morse_violated": 45,
+      "min_sigma_min": 0.0067526917528410915,
+      "min_re_S": -4.6875
+    },
+    "normal_path": {
+      "n_samples": 500,
+      "min_sigma_min": 0.9746557559811247,
+      "folded_count": 0
+    }
+  },
+  "frozen_v6_checks": [
+    {
+      "name": "frozen_v6_assert_L191",
+      "category": "frozen_v6_threshold",
+      "threshold": "thimble.takagi_rel_err < 1e-10",
+      "actual": true,
+      "passed": true,
+      "detail": "Takagi error too large: 2.447160980363918e-15"
+    },
+    {
+      "name": "frozen_v6_assert_L214",
+      "category": "frozen_v6_threshold",
+      "threshold": "max_rel_err < 1e-9",
+      "actual": true,
+      "passed": true,
+      "detail": "Jacobian max_rel_err=3.129e-10 >= 1e-9"
+    },
+    {
+      "name": "frozen_v6_assert_L259",
+      "category": "frozen_v6_threshold",
+      "threshold": "kappa8 >= 20.0",
+      "actual": true,
+      "passed": true,
+      "detail": "d=8 kappa=28.30 < 20"
+    },
+    {
+      "name": "frozen_v6_assert_L260",
+      "category": "frozen_v6_threshold",
+      "threshold": "kappa12 >= 20.0",
+      "actual": true,
+      "passed": true,
+      "detail": "d=12 kappa=27.63 < 20"
+    },
+    {
+      "name": "frozen_v6_assert_L261",
+      "category": "frozen_v6_threshold",
+      "threshold": "th8.takagi_rel_err < 1e-10",
+      "actual": true,
+      "passed": true,
+      "detail": "th8.takagi_rel_err < 1e-10"
+    },
+    {
+      "name": "frozen_v6_assert_L262",
+      "category": "frozen_v6_threshold",
+      "threshold": "th12.takagi_rel_err < 1e-10",
+      "actual": true,
+      "passed": true,
+      "detail": "th12.takagi_rel_err < 1e-10"
+    },
+    {
+      "name": "frozen_v6_assert_L263",
+      "category": "frozen_v6_threshold",
+      "threshold": "mc8[\"avg_sign\"] >= 0.45",
+      "actual": true,
+      "passed": true,
+      "detail": "d=8 avg_sign=0.8031 < 0.45"
+    },
+    {
+      "name": "frozen_v6_assert_L264",
+      "category": "frozen_v6_threshold",
+      "threshold": "mc12[\"avg_sign\"] >= 0.30",
+      "actual": true,
+      "passed": true,
+      "detail": "d=12 avg_sign=0.6012 < 0.30"
+    },
+    {
+      "name": "frozen_v6_assert_L265",
+      "category": "frozen_v6_threshold",
+      "threshold": "mc8[\"avg_sign\"] > mc8_tan[\"avg_sign\"]",
+      "actual": true,
+      "passed": true,
+      "detail": "v6.1 did not beat tangent plane on d=8"
+    },
+    {
+      "name": "frozen_v6_assert_L266",
+      "category": "frozen_v6_threshold",
+      "threshold": "mc12[\"avg_sign\"] > mc12_tan[\"avg_sign\"]",
+      "actual": true,
+      "passed": true,
+      "detail": "v6.1 did not beat tangent plane on d=12"
+    },
+    {
+      "name": "frozen_v6_assert_L280",
+      "category": "frozen_v6_threshold",
+      "threshold": "rel_err < 0.03",
+      "actual": true,
+      "passed": true,
+      "detail": "Verifiable integral rel_err=0.0023 >= 0.03 at R_damp=3.5"
+    },
+    {
+      "name": "frozen_v6_assert_L280",
+      "category": "frozen_v6_threshold",
+      "threshold": "rel_err < 0.03",
+      "actual": true,
+      "passed": true,
+      "detail": "Verifiable integral rel_err=0.0032 >= 0.03 at R_damp=5.0"
+    },
+    {
+      "name": "frozen_v6_assert_L280",
+      "category": "frozen_v6_threshold",
+      "threshold": "rel_err < 0.03",
+      "actual": true,
+      "passed": true,
+      "detail": "Verifiable integral rel_err=0.0023 >= 0.03 at R_damp=8.0"
+    },
+    {
+      "name": "frozen_v6_assert_L296",
+      "category": "frozen_v6_threshold",
+      "threshold": "max_homology_diff < 0.03",
+      "actual": true,
+      "passed": true,
+      "detail": "Homology invariance violated: diff=0.0053"
+    },
+    {
+      "name": "frozen_v6_assert_L332",
+      "category": "frozen_v6_threshold",
+      "threshold": "time_ratio <= 2.5",
+      "actual": true,
+      "passed": true,
+      "detail": "Timing scaling d=8->16 ratio=1.118 > 2.5"
+    },
+    {
+      "name": "frozen_v6_assert_L428",
+      "category": "frozen_v6_threshold",
+      "threshold": "np.all(res_axis.optimal_radii <= 0.85 * est_axis.d_sing + 1e-12)",
+      "actual": true,
+      "passed": true,
+      "detail": "np.all(res_axis.optimal_radii <= 0.85 * est_axis.d_sing + 1e-12)"
+    },
+    {
+      "name": "frozen_v6_assert_L429",
+      "category": "frozen_v6_threshold",
+      "threshold": "res_axis.joint_norm_bound <= 1e4",
+      "actual": true,
+      "passed": true,
+      "detail": "Axis joint_norm_bound=8.16e+01 > 1e4"
+    },
+    {
+      "name": "frozen_v6_assert_L430",
+      "category": "frozen_v6_threshold",
+      "threshold": "audit_axis[\"total_violations\"] == 0",
+      "actual": true,
+      "passed": true,
+      "detail": "Axis violations: {'n_trials': 50, 'torus_violations': 0, 'remainder_violations': 0, 'total_violations': 0, 'max_observed_h': 7.256994203456086, 'certified_M_R_h': 8.708393044147304, 'headroom_ratio': 1.2, 'max_observed_remainder': 0.00012595638816608276, 'certified_scalar_remainder_bound_h': 0.009732416887225105}"
+    },
+    {
+      "name": "frozen_v6_assert_L470",
+      "category": "frozen_v6_threshold",
+      "threshold": "np.all(res_oblique.optimal_radii <= 0.85 * est_oblique.d_sing + 1e-12)",
+      "actual": true,
+      "passed": true,
+      "detail": "np.all(res_oblique.optimal_radii <= 0.85 * est_oblique.d_sing + 1e-12)"
+    },
+    {
+      "name": "frozen_v6_assert_L471",
+      "category": "frozen_v6_threshold",
+      "threshold": "float(np.dot([0.35, 0.20, 0.15], res_oblique.optimal_radii)) <= 0.85 + 1e-12",
+      "actual": true,
+      "passed": true,
+      "detail": "float(np.dot([0.35, 0.20, 0.15], res_oblique.optimal_radii)) <= 0.85 + 1e-12"
+    },
+    {
+      "name": "frozen_v6_assert_L472",
+      "category": "frozen_v6_threshold",
+      "threshold": "res_oblique.joint_norm_bound <= 1e4",
+      "actual": true,
+      "passed": true,
+      "detail": "Oblique joint_norm_bound=2.47e+01 > 1e4"
+    },
+    {
+      "name": "frozen_v6_assert_L475",
+      "category": "frozen_v6_threshold",
+      "threshold": "audit_oblique[\"total_violations\"] == 0",
+      "actual": true,
+      "passed": true,
+      "detail": "Oblique violations: {'n_trials': 50, 'torus_violations': 0, 'remainder_violations': 0, 'total_violations': 0, 'max_observed_h': 3.601037094041737, 'certified_M_R_h': 4.321244512850084, 'headroom_ratio': 1.2, 'max_observed_remainder': 2.769251268975552e-05, 'certified_scalar_remainder_bound_h': 0.0015282701446271804}"
+    },
+    {
+      "name": "frozen_v6_assert_L557",
+      "category": "frozen_v6_threshold",
+      "threshold": "n_triggered > 0",
+      "actual": true,
+      "passed": true,
+      "detail": "Competing saddle test failed to trigger any circuit breaker!"
+    },
+    {
+      "name": "frozen_v6_assert_L558",
+      "category": "frozen_v6_threshold",
+      "threshold": "n_morse > 0",
+      "actual": true,
+      "passed": true,
+      "detail": "Morse bad-region breaker never triggered! min_re_S=-4.6875"
+    },
+    {
+      "name": "frozen_v6_assert_L559",
+      "category": "frozen_v6_threshold",
+      "threshold": "n_folded > 0",
+      "actual": true,
+      "passed": true,
+      "detail": "Folding breaker never triggered! min_sigma=0.0068"
+    },
+    {
+      "name": "frozen_v6_assert_L580",
+      "category": "frozen_v6_threshold",
+      "threshold": "normal_min_sigma >= 0.1",
+      "actual": true,
+      "passed": true,
+      "detail": "Normal path folded: min_sigma=0.9747 < 0.1"
+    },
+    {
+      "name": "frozen_v6_assert_L581",
+      "category": "frozen_v6_threshold",
+      "threshold": "normal_folded_count == 0",
+      "actual": true,
+      "passed": true,
+      "detail": "normal_folded_count == 0"
+    },
+    {
+      "name": "frozen_v6_assert_L614",
+      "category": "frozen_v6_threshold",
+      "threshold": "total_time < 20.0",
+      "actual": true,
+      "passed": true,
+      "detail": "Benchmark exceeded 20s limit: 0.93s"
+    }
+  ],
+  "original_baseline_audit": {
+    "repo": "structured-derivative-solvers",
+    "original_problem_alignment": {
+      "repo_title": "Structured high-order derivative solvers",
+      "original_problem": "High-order mixed partial derivatives of exp(b^T x + x^T K x / 2) at x=0 and parameter sensitivities via rank-one off-diagonal cuts (Residue/).",
+      "residue_dir_present": true,
+      "v6_loaded": true,
+      "v6_load_error": null,
+      "v6_exports": [
+        "Callable",
+        "CauchyBoundResult",
+        "Dict",
+        "List",
+        "LocalCauchyBoundEstimator",
+        "LowRankQuadraticThimble",
+        "Optional",
+        "Sequence",
+        "ThimbleEvalResult",
+        "Tuple",
+        "annotations",
+        "dataclass",
+        "eigh",
+        "field",
+        "minimize",
+        "np",
+        "svdvals",
+        "takagi_factorization"
+      ],
+      "v5_loaded": true,
+      "v5_load_error": null,
+      "v5_exports": [
+        "Any",
+        "Dict",
+        "List",
+        "Sequence",
+        "Tuple",
+        "annotations",
+        "eval_hermite_derivatives",
+        "gammaln",
+        "hermite_table_batch",
+        "joint_norm_remainder_bound_v51",
+        "math",
+        "np",
+        "partitioned_cavity_delta1_delta2_v51",
+        "qmc",
+        "solve_linear_thimble_rqmc_v51",
+        "student_t",
+        "time"
+      ],
+      "v6_supports_original_mixed_derivatives": false,
+      "v6_supports_parameter_sensitivities": false
+    },
+    "comparisons": {
+      "original_mixed_derivative_4d": {
+        "exact_recurrence": {
+          "value": 0.092025,
+          "elapsed_s": 2.820899999989024e-05
+        },
+        "param_sensitivity_db0": {
+          "exact": -0.022749999999999996,
+          "fd": -0.022750000001903192,
+          "rel_err": 8.365698244029551e-11
+        },
+        "cauchy_polydisk_baseline": {
+          "value": 0.09202502218666614,
+          "rel_err": 2.410938999530103e-07,
+          "elapsed_s": 0.0005509580000000458
+        },
+        "real_axis_mc_baseline": {
+          "value": 0.16111317472844774,
+          "rel_err": 0.7507544116104076
+        },
+        "v5_linear_thimble_rqmc": {
+          "ok": true,
+          "estimate": {
+            "real": 0.10379396585626388,
+            "imag": 0.0,
+            "abs": 0.10379396585626388
+          },
+          "avg_sign": 0.17210567302829177,
+          "rel_err": 0.12788878952745325,
+          "elapsed_s": 0.010485499999999925
+        },
+        "v6_solver": "not_implemented"
+      },
+      "oscillatory_8d": {
+        "8d_gaussian_cubic": {
+          "exact": {
+            "real": 0.5393494061962313,
+            "imag": -31.672312164484968,
+            "abs": 31.67690413576659
+          },
+          "v6_quadratic_thimble": {
+            "ok": true,
+            "estimate": {
+              "real": -0.5533743166900629,
+              "imag": 31.632385738515087,
+              "abs": 31.637225710301855
+            },
+            "avg_sign": 0.9985951950990022,
+            "elapsed_s": 0.006325707999999874,
+            "mode": "neg",
+            "rel_err": 1.9987473480820273
+          },
+          "baseline_tangent_plane": {
+            "estimate": {
+              "real": 0.553374316690063,
+              "imag": -31.632385738515058,
+              "abs": 31.63722571030183
+            },
+            "avg_sign": 0.9985951950990022,
+            "elapsed_s": 0.0009980419999999768,
+            "rel_err": 0.0013359276766453303
+          },
+          "baseline_real_axis_mc": {
+            "estimate": {
+              "real": 1.3780815354877791,
+              "imag": -20.803422758435303,
+              "abs": 20.84901693568875
+            },
+            "avg_sign": 0.013377227368087136,
+            "elapsed_s": 0.00046954199999982293,
+            "rel_err": 0.34413726257289184
+          }
+        },
+        "8d_goe": {
+          "exact": {
+            "real": 47.52408917068238,
+            "imag": -11.692600086284235,
+            "abs": 48.94135212967399
+          },
+          "v6_quadratic_thimble": {
+            "ok": true,
+            "estimate": {
+              "real": 47.524089170682444,
+              "imag": -11.692600086284235,
+              "abs": 48.94135212967405
+            },
+            "avg_sign": 1.0,
+            "elapsed_s": 0.006072000000000077,
+            "mode": "neg",
+            "rel_err": 1.306642408427366e-15
+          },
+          "baseline_tangent_plane": {
+            "estimate": {
+              "real": 47.52408917068239,
+              "imag": -11.692600086284232,
+              "abs": 48.94135212967399
+            },
+            "avg_sign": 1.0,
+            "elapsed_s": 0.0010090000000000376,
+            "rel_err": 1.623189581959797e-16
+          },
+          "baseline_real_axis_mc": {
+            "estimate": {
+              "real": 26.529727899288705,
+              "imag": 13.035449336887131,
+              "abs": 29.559252389477795
+            },
+            "avg_sign": 0.018965922530757167,
+            "elapsed_s": 0.0005191250000000647,
+            "rel_err": 0.6627982670428363
+          }
+        }
+      },
+      "cauchy_bounds": {
+        "regular_exp": {
+          "true_deriv_abs": 1.0,
+          "direct_cauchy_baseline": 5.118576565607272,
+          "v6_estimator": {
+            "ok": true,
+            "bound": 3.261938194150854,
+            "method": "optimize_and_certify",
+            "elapsed_s": 0.018844583000000137
+          },
+          "valid_upper_bound": true
+        },
+        "near_pole": {
+          "true_deriv_abs": 74999.99999999999,
+          "direct_cauchy_baseline": 948148.1481481479,
+          "v6_estimator": {
+            "ok": true,
+            "bound": 72337.96296296295,
+            "method": "optimize_and_certify",
+            "elapsed_s": 0.020192291999999945
+          },
+          "valid_upper_bound": false
+        }
+      },
+      "signed_high_order_vs_hermite": {
+        "cases": {
+          "signed_cancel_d4_ord12": {
+            "dim": 4,
+            "total_order": 12,
+            "n_outputs": 15,
+            "eig_range": [
+              -0.5017379799165377,
+              0.6018586220144178
+            ],
+            "fd_sensitivity_max_rel_err": 1.8244181366989956e-10,
+            "exact_recurrence": {
+              "value": -1.6974403404779344,
+              "elapsed_ms": 0.33
+            },
+            "hermite_order2_control": {
+              "val_rel_err": 0.048416490470866234,
+              "max_rel_err": 0.9535936197836847,
+              "median_rel_err": 0.018869391768627144,
+              "bound_valid_count": 15,
+              "bound_total_count": 15,
+              "median_bound_tightness": 603.97,
+              "max_bound_tightness": 8136.41,
+              "eval_only_ms": 0.794,
+              "eval_plus_bound_ms": 2.072,
+              "speedup_vs_exact": 0.16
+            },
+            "v5_linear_thimble_rqmc_val_only": {
+              "rel_err": 5.680524408689486,
+              "avg_sign": 0.1059547979274708,
+              "circuit_breaker_tripped": false,
+              "elapsed_ms": 5.897
+            },
+            "v6_solver": "not_implemented"
+          },
+          "signed_moderate_d4_ord16": {
+            "dim": 4,
+            "total_order": 16,
+            "n_outputs": 15,
+            "eig_range": [
+              -0.538666746636951,
+              0.5218554751134156
+            ],
+            "fd_sensitivity_max_rel_err": 9.82485433615325e-11,
+            "exact_recurrence": {
+              "value": 114.31989699574599,
+              "elapsed_ms": 0.59
+            },
+            "hermite_order2_control": {
+              "val_rel_err": 0.4712611036880248,
+              "max_rel_err": 3.9526809933689475,
+              "median_rel_err": 0.729644989185112,
+              "bound_valid_count": 15,
+              "bound_total_count": 15,
+              "median_bound_tightness": 9.85,
+              "max_bound_tightness": 150.74,
+              "eval_only_ms": 0.782,
+              "eval_plus_bound_ms": 1.978,
+              "speedup_vs_exact": 0.3
+            },
+            "v5_linear_thimble_rqmc_val_only": {
+              "rel_err": 0.8726137816646715,
+              "avg_sign": 0.20793780245814592,
+              "circuit_breaker_tripped": false,
+              "elapsed_ms": 5.261
+            },
+            "v6_solver": "not_implemented"
+          },
+          "signed_high_d6_ord24": {
+            "dim": 6,
+            "total_order": 24,
+            "n_outputs": 28,
+            "eig_range": [
+              -0.4004844225921539,
+              0.4505308943479948
+            ],
+            "fd_sensitivity_max_rel_err": 1.7391309306300197e-10,
+            "exact_recurrence": {
+              "value": 83616669.29973195,
+              "elapsed_ms": 7.556
+            },
+            "hermite_order2_control": {
+              "val_rel_err": 0.0022666296185913887,
+              "max_rel_err": 0.0022666296185913887,
+              "median_rel_err": 0.001298039550118881,
+              "bound_valid_count": 28,
+              "bound_total_count": 28,
+              "median_bound_tightness": 2.21,
+              "max_bound_tightness": 2.31,
+              "eval_only_ms": 1.837,
+              "eval_plus_bound_ms": 4.853,
+              "speedup_vs_exact": 1.56
+            },
+            "v5_linear_thimble_rqmc_val_only": {
+              "rel_err": 0.11845208568338182,
+              "avg_sign": 0.1693985906507735,
+              "circuit_breaker_tripped": false,
+              "elapsed_ms": 9.012
+            },
+            "v6_solver": "not_implemented"
+          }
+        },
+        "v6_cauchy_on_signed_gf": {
+          "ok": true,
+          "dim": 3,
+          "order": 3,
+          "elapsed_ms": 70.86,
+          "deriv_norm_bound_3": 1571.3936814056146,
+          "true_taylor_l2_3": 19.932380309491947,
+          "deriv_bound_valid": true,
+          "deriv_tightness_ratio": 78.84,
+          "remainder_bound_3": 0.10342493572430181,
+          "true_remainder_3": 0.011460879986183059,
+          "remainder_bound_valid": true,
+          "remainder_tightness_ratio": 9.02
+        }
+      }
+    },
+    "checks": [
+      {
+        "name": "original_problem_alignment",
+        "category": "alignment",
+        "threshold": "v6.1 solves exact mixed partial derivatives of exp(b^T x + x^T K x / 2) at x=0 and parameter sensitivities",
+        "actual": "v6_exports=['Callable', 'CauchyBoundResult', 'Dict', 'List', 'LocalCauchyBoundEstimator', 'LowRankQuadraticThimble', 'Optional', 'Sequence', 'ThimbleEvalResult', 'Tuple', 'annotations', 'dataclass', 'eigh', 'field', 'minimize', 'np', 'svdvals', 'takagi_factorization']; drifted to oscillatory thimbles & Cauchy remainder bounds",
+        "passed": false,
+        "detail": "Frozen v6.1 does not implement the original Residue/ mixed-derivative or parameter-sensitivity problem."
+      },
+      {
+        "name": "restored_original_reference_consistency",
+        "category": "original_problem",
+        "threshold": "cauchy_rel < 1e-4 and sens_fd_rel < 1e-6",
+        "actual": {
+          "cauchy_rel": 2.410938999530103e-07,
+          "sens_rel": 8.365698244029551e-11
+        },
+        "passed": true,
+        "detail": "exact=0.092025, cauchy=0.092025"
+      },
+      {
+        "name": "v5_mixed_derivative_accuracy",
+        "category": "v5_comparison",
+        "threshold": "v5.1 rel_err < 0.10",
+        "actual": 0.12788878952745325,
+        "passed": false,
+        "detail": "real_mc_rel=7.5075e-01"
+      },
+      {
+        "name": "v6_mixed_derivative_coverage",
+        "category": "v5_comparison",
+        "threshold": "v6.1 solves (K, b, alpha) mixed derivative",
+        "actual": "not_implemented",
+        "passed": false,
+        "detail": "v6.1 has no mixed-derivative solver."
+      },
+      {
+        "name": "8d_gaussian_cubic_v6_vs_baselines",
+        "category": "oscillatory_integral",
+        "threshold": "v6 rel_err < 0.10 and v6 rel_err < real_mc rel_err",
+        "actual": {
+          "v6_rel_err": 1.9987473480820273,
+          "tangent_rel_err": 0.0013359276766453303,
+          "real_mc_rel_err": 0.34413726257289184
+        },
+        "passed": false,
+        "detail": "avg_sign: v6=0.9985951950990022, tangent=0.999, real=0.013"
+      },
+      {
+        "name": "8d_goe_v6_vs_baselines",
+        "category": "oscillatory_integral",
+        "threshold": "v6 rel_err < 0.10 and v6 rel_err < real_mc rel_err",
+        "actual": {
+          "v6_rel_err": 1.306642408427366e-15,
+          "tangent_rel_err": 1.623189581959797e-16,
+          "real_mc_rel_err": 0.6627982670428363
+        },
+        "passed": true,
+        "detail": "avg_sign: v6=1.0, tangent=1.000, real=0.019"
+      },
+      {
+        "name": "v6_cauchy_regular_exp",
+        "category": "cauchy_bound",
+        "threshold": "valid upper bound (>= true_deriv_abs)",
+        "actual": {
+          "v6_bound": 3.261938194150854,
+          "true_deriv_abs": 1.0,
+          "baseline": 5.118576565607272
+        },
+        "passed": true,
+        "detail": "ok=True, err=None"
+      },
+      {
+        "name": "v6_cauchy_near_pole",
+        "category": "cauchy_bound",
+        "threshold": "valid upper bound (>= true_deriv_abs)",
+        "actual": {
+          "v6_bound": 72337.96296296295,
+          "true_deriv_abs": 74999.99999999999,
+          "baseline": 948148.1481481479
+        },
+        "passed": false,
+        "detail": "ok=True, err=None"
+      },
+      {
+        "name": "signed_high_order_hermite_bounds",
+        "category": "signed_hermite_audit",
+        "threshold": "100% valid upper bounds across 58 signed outputs & fd_sens_rel < 1e-6",
+        "actual": {
+          "valid_bounds": "58/58",
+          "max_fd_sens_rel": 1.8244181366989956e-10
+        },
+        "passed": true,
+        "detail": "All 58/58 signed mixed-derivative & sensitivity Hermite bounds valid; max FD sens err=1.82e-10."
+      },
+      {
+        "name": "v5_rqmc_vs_hermite_signed",
+        "category": "signed_hermite_audit",
+        "threshold": "v5.1 RQMC matches or beats Hermite accuracy & speed on all 3 signed cases",
+        "actual": {
+          "signed_cancel_d4_ord12": {
+            "v5_rel": 5.680524408689486,
+            "hermite_rel": 0.048416490470866234,
+            "v5_ms": 5.897,
+            "hermite_ms": 2.072
+          },
+          "signed_moderate_d4_ord16": {
+            "v5_rel": 0.8726137816646715,
+            "hermite_rel": 0.4712611036880248,
+            "v5_ms": 5.261,
+            "hermite_ms": 1.978
+          },
+          "signed_high_d6_ord24": {
+            "v5_rel": 0.11845208568338182,
+            "hermite_rel": 0.0022666296185913887,
+            "v5_ms": 9.012,
+            "hermite_ms": 4.853
+          }
+        },
+        "passed": false,
+        "detail": "v5.1 RQMC value error 11.8%-568.1% and slower than Hermite even for 1 output vs Hermite's 15-28 outputs + bounds."
+      },
+      {
+        "name": "v6_signed_mixed_and_sensitivities",
+        "category": "signed_hermite_audit",
+        "threshold": "v6.1 solves signed high-order mixed derivatives & parameter sensitivities vs Hermite",
+        "actual": "not_implemented",
+        "passed": false,
+        "detail": "Frozen v6.1 implements neither signed high-order mixed derivatives nor parameter sensitivities."
+      },
+      {
+        "name": "v6_cauchy_bound_on_signed_gf",
+        "category": "signed_hermite_audit",
+        "threshold": "valid upper bounds on signed F(z)=exp(b^T z + 0.5 z^T K z)",
+        "actual": {
+          "deriv_ratio": 78.84,
+          "rem_ratio": 9.02,
+          "elapsed_ms": 70.86
+        },
+        "passed": true,
+        "detail": "Valid but loose & slow: deriv 78.84x, rem 9.02x, 70.86ms."
+      }
+    ],
+    "summary": {
+      "passed": 5,
+      "failed": 7,
+      "total": 12,
+      "pass_rate": 0.4167
+    },
+    "elapsed_s": 0.417651542
+  },
+  "verification_summary": {
+    "frozen_v6_passed": 28,
+    "frozen_v6_failed": 0,
+    "frozen_v6_total": 28,
+    "audit_passed": 5,
+    "audit_failed": 7,
+    "audit_total": 12,
+    "original_problem_aligned": false,
+    "frozen_v6_failed_names": [],
+    "audit_failed_names": [
+      "original_problem_alignment",
+      "v5_mixed_derivative_accuracy",
+      "v6_mixed_derivative_coverage",
+      "8d_gaussian_cubic_v6_vs_baselines",
+      "v6_cauchy_near_pole",
+      "v5_rqmc_vs_hermite_signed",
+      "v6_signed_mixed_and_sensitivities"
+    ]
+  }
+}
